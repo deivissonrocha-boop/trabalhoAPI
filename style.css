@@ -1,0 +1,98 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #84c7fa);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+.container {
+    background: white;
+    max-width: 620px;
+    width: 600px;
+    height: 500px;
+    margin: 20px;
+    padding: 30px 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #2d3436;
+    font-size: 2.2rem;
+    margin-top: 30px;
+}
+
+.input {
+    color: #000000;
+    padding: 14px 18px;
+    font-size: 1.1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    width: 280px;
+    outline: none;
+    transition: all 0.3s;
+    margin-top: 20px;
+}
+
+.cidadeInput:focus {
+    border-color: #0984e3;
+    box-shadow: 0 0 0 3px rgba(9, 132, 227, 0.2);
+}
+
+button {
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    background: #0984e3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0077d6;
+}
+
+.container2{
+    background-color: #f7f7f7;
+    width: 400px;
+    height: 200px;
+    margin-left: 75px;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+}
+
+.resultado {
+    font-size: 20px;
+    font-weight: 600px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+    .search-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #cityInput {
+        width: 100%;
+        max-width: 300px;
+    }
+}
